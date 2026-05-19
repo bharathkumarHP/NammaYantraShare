@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "567423511838",
+    "firebase_url": "https://nammayantrashare-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "nammayantrashare",
+    "storage_bucket": "nammayantrashare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567423511838:android:ec86eb2dfdf04c3c6d2d0f",
+        "android_client_info": {
+          "package_name": "com.example.nammayantrashare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbqsnSarI3e6wwpoFQx-ZB7reG9Bp7PVk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

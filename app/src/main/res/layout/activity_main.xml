@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEEEEE">
+
+    <ImageView
+        android:id="@+id/profileImage"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:src="@mipmap/ic_launcher"
+        android:background="@drawable/circle_background"
+        android:padding="5dp"
+        android:scaleType="centerCrop"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:padding="30dp">
+
+        <Button
+            android:id="@+id/viewMachinesButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="VIEW AVAILABLE MACHINES"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:backgroundTint="#0B7D91"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/viewBookingButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="VIEW MY BOOKING"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:backgroundTint="#0B7D91"
+            android:layout_marginBottom="25dp"/>
+
+        <Button
+            android:id="@+id/adminButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="ADMIN LOGIN"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:backgroundTint="#0B7D91"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

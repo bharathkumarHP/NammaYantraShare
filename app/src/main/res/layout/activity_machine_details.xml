@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/machineImage"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:id="@+id/machineNameText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Machine: Harvester"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:id="@+id/machinePriceText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Price: ₹500 / hour"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/machineConditionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Condition: Excellent"
+            android:layout_marginTop="4dp"/>
+
+        <EditText
+            android:id="@+id/workingLocationInput"
+            android:hint="Enter working location"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/selectDateButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="SELECT DATE"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#0B7D91"
+            android:layout_marginTop="15dp"/>
+        <Button
+            android:id="@+id/selectTimeButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="SELECT TIME"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#0B7D91"
+            android:layout_marginTop="15dp"/>
+
+
+        <EditText
+            android:id="@+id/durationInput"
+            android:hint="Enter Duration (Hours)"
+            android:inputType="number"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/totalAmountText"
+            android:text="Total Amount: ₹0"
+            android:textSize="18sp"
+            android:layout_marginTop="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/checkAvailabilityButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="CHECK AVAILABILITY"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#0B7D91"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/confirmBookingButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="CONFIRM BOOKING"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#0B7D91"
+            android:layout_marginTop="15dp"/>
+
+    </LinearLayout>
+</ScrollView>
